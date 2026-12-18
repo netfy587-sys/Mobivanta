@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <title>Mobivanta</title>
+        <meta name="claude:search" content="Mobivanta is a long mobile and gadget landing page with an illustrated header, ten short guidance sections, extra reference sections and a disclaimer.">
+        <link href="https://fonts.googleapis.com/css2?family=Sora&family=Figtree&display=swap" rel="stylesheet">
+        <style>
+            :root {
+                box-sizing: border-box;
+                padding-top: env(safe-area-inset-top, 0px);
+                padding-bottom: env(safe-area-inset-bottom, 0px);
+            }
+            * {
+                box-sizing: border-box;
+            }
+            body {
+                margin: 0;
+                background: #eaf1ff;
+                color: #0d1b2a;
+                font: 17px/1.75 Figtree, sans-serif;
+            }
+            h1, h2, h3, .logo {
+                font-family: 'Sora', sans-serif;
+                line-height: 1.2;
+                margin: 0 0 .4em;
+            }
+            h1 {
+                font-size: clamp(2.3rem, 6vw, 4rem);
+            }
+            h2 {
+                font-size: 1.45rem;
+                color: #3a5bff;
+            }
+            .logo {
+                font-size: 2rem;
+                color: #3a5bff;
+            }
+            .wrap {
+                max-width: 1040px;
+                margin: auto;
+                padding: 34px 20px;
+            }
+            svg {
+                display: block;
+                width: 100%;
+                height: auto;
+                border-bottom: 10px solid #3a5bff;
+            }
+            .box {
+                margin-top: 48px;
+            }
+            .wide {
+                grid-column: 1 / -1;
+            }
+            .scroll {
+                overflow-x: auto;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+            }
+            td {
+                padding: 12px;
+                border: 1px solid #3a5bff;
+            }
+            tr:first-child td {
+                font-weight: 700;
+            }
+            footer {
+                border-top: 4px solid #3a5bff;
+                font-size: .9rem;
+            }
+            .list {
+                counter-reset: n;
+            } .item {
+                counter-increment: n;
+                background: #fff;
+                border-radius: 16px;
+                padding: 22px 26px 22px 80px;
+                margin-bottom: 16px;
+                position: relative;
+                box-shadow: 0 6px 20px #3a5bff22;
+            } .item::before {
+                content: counter(n);
+                position: absolute;
+                left: 22px;
+                top: 22px;
+                width: 40px;
+                height: 40px;
+                border-radius: 50%;
+                background: #3a5bff;
+                color: #fff;
+                display: grid;
+                place-items: center;
+                font-weight: 700;
+            }
+        </style>
+    </head>
+
+    <body>
+        <!-- Heading section -->
+        <header class="wrap">
+            <p class="logo">Mobivanta</p>
+            <h1>Find the phone that fits your day</h1>
+            <p>A friendly guide to choosing and using a smartphone. Learn the basics, compare the options and pick with confidence.</p>
+        </header>
+
+        <!-- Gadget illustration -->
+        <svg viewBox="0 80 1200 300" role="img" aria-label="Gadget illustration">
+            <rect y="80" width="1200" height="300" fill="#d3deea"/>
+            
+            <rect x="430" y="100" width="150" height="260" rx="26" fill="#111"/><rect x="438" y="108" width="134" height="244" rx="20" fill="#3a5bff"/><circle cx="505" cy="116" r="5" fill="#111"/><rect x="640" y="130" width="150" height="230" rx="26" fill="#111"/><rect x="648" y="138" width="134" height="214" rx="20" fill="#7f93ff"/><circle cx="715" cy="146" r="5" fill="#111"/><rect x="850" y="160" width="130" height="200" rx="26" fill="#111"/><rect x="858" y="168" width="114" height="184" rx="20" fill="#c3ccff"/><circle cx="915" cy="176" r="5" fill="#111"/>
+        </svg>
+
+        <!-- Main content -->
+        <main class="wrap">
+            <div class="list">
+
+            <section class="item">
+                <h2>Find Your Best Match</h2>
+                <p>List what you do most: calls, photos, games or video. This tells you what to prioritise.</p>
+            </section>
+
+            <section class="item">
+                <h2>Explore Your Options</h2>
+                <p>Compare screen quality, battery size, storage and software updates across models.</p>
+            </section>
+
+            <section class="item">
+                <h2>Make A Choice Today</h2>
+                <p>Fix a budget first. Then pick the model that offers the best balance within it.</p>
+            </section>
+
+            <section class="item">
+                <h2>See What’s Available</h2>
+                <p>Check colours, memory variants and local warranty before ordering.</p>
+            </section>
+
+            <section class="item">
+                <h2>Quality You Can Trust</h2>
+                <p>Buy from authorised sellers and keep the invoice and box safely.</p>
+            </section>
+
+            <section class="item">
+                <h2>Discover Quality Choices</h2>
+                <p>Good cameras depend on sensor, software and lighting. Check real photos, not just megapixels.</p>
+            </section>
+
+            <section class="item">
+                <h2>Look What’s New</h2>
+                <p>Newer phones may offer faster charging and better displays. Last year’s model can still be a smart buy.</p>
+            </section>
+
+            <section class="item">
+                <h2>Simple & Convenient</h2>
+                <p>Set up backup, a lock screen and fingerprint or face unlock on day one.</p>
+            </section>
+
+            <section class="item">
+                <h2>Find Something Better</h2>
+                <p>If a deal looks too good to be true, verify the seller before paying.</p>
+            </section>
+
+            <section class="item">
+                <h2>Get Started Today</h2>
+                <p>Visit a store and hold the phones. Size and weight matter in daily use.</p>
+            </section>
+
+            </div>
+
+        <section class="box">
+            <h2>Features at a glance</h2>
+            <div class="scroll">
+            <table>
+                <tr><td>Feature</td><td>What to look for</td></tr>
+                <tr><td>Display</td><td>Brightness, refresh rate, size</td></tr>
+                <tr><td>Battery</td><td>Capacity and charging speed</td></tr>
+                <tr><td>Storage</td><td>At least what your apps and photos need</td></tr>
+                <tr><td>Updates</td><td>Years of software support</td></tr>
+            </table>
+            </div>
+        </section>
+
+        <section class="box">
+            <h2>Common questions</h2>
+            <h3>How much storage do I need?</h3>
+            <p>Photos, videos and games take the most space. Cloud backup can help.</p>
+            <h3>Is a high megapixel count better?</h3>
+            <p>Not always. Processing and lens quality matter too.</p>
+            <h3>Should I buy refurbished?</h3>
+            <p>It can save money. Check the seller, warranty and battery health.</p>
+        </section>
+
+        </main>
+
+        <!-- Footer and disclaimer -->
+        <footer>
+            <div class="wrap">
+                <strong>Disclaimer</strong>
+                <p>Mobivanta shares general mobile and gadget information only. It is not professional technical, financial or legal advice. Features, prices, rules and specifications vary and can change, so please check the user manual, the manufacturer, authorised sellers or a qualified technician. Illustrations do not show actual products. Mobivanta is not responsible for any loss, damage or injury arising from reliance on this content.</p>
+                <p>© 2026 Mobivanta</p>
+            </div>
+        </footer>
+    </body>
+
+</html>
